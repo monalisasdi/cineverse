@@ -1,0 +1,74 @@
+# =========================
+# OS / Editor
+# =========================
+.DS_Store
+.vscode/
+.idea/
+
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+env/
+venv/
+mon_env/
+
+# =========================
+# Flask / runtime
+# =========================
+instance/
+flask_session/
+*.sqlite
+*.db
+
+# =========================
+# Secrets
+# =========================
+.env
+.env.*
+client_secret.json
+back-end/usertoken
+
+# =========================
+# Coverage / logs
+# =========================
+.coverage
+.coveragerc
+htmlcov/
+*.log
+
+# =========================
+# React / Node
+# =========================
+client/node_modules/
+client/build/
+client/dist/
+npm-debug.log*
+yarn-error.log*
+
+# =========================
+# Docker (tu ne l'utilises pas)
+# =========================
+docker-compose.yml
+docker-compose.yaml
+back-end/Dockerfile
+client/Dockerfile
+client/Dockerfile.react
+
+# =========================
+# Optional: datasets / heavy files
+# =========================
+back-end/movies.csv
+*.pkl
+*.joblib
+
+# =========================
+# Optional: docs / large assets
+# =========================
+Diagrammes/
+Sources/
+tableau de répartition des tâches.png
